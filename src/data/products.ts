@@ -1,8 +1,9 @@
 import glutabalImg from "../assets/products/glutabal.jpeg";
 import glutabalInjImg from "../assets/products/glutabal-inj.jpeg";
 import thiobalImg from "../assets/products/thiobal.jpeg";
-// import ursogestImg from "../assets/products/gastro/ursogest-300.jpeg";
-// import gasobal from "../assets/products/gastro/gasobal.jpeg";
+import gasobalImg from "../assets/products/simethicone active charcoal.jpg";
+import cintovenImg from "../assets/products/pantoprazole.jpg";
+import ursogestImg from "../assets/products/ursedeoxicholic acid.jpg";
 import venraft from "../assets/products/venraft.jpeg";
 import hemaven from "../assets/products/hemaven.jpeg";
 import balq10 from "../assets/products/bal-q10.jpeg";
@@ -54,31 +55,38 @@ export const products = {
       category: "gastroenterology",
     },
 
-    // {
-    //   name: "URSOGEST 300",
-    //   slug: "ursogest-300",
-    //   composition: "Ursodeoxycholic Acid 300mg",
-    //   seoTitle: "URSOGEST 300 Ursodeoxycholic Acid Tablet | Balsven",
-    //   seoDescription:
-    //     "URSOGEST 300 contains Ursodeoxycholic Acid 300mg for liver support and management of biliary and hepatic conditions.",
-    //   keywords:
-    //     "Ursodeoxycholic Acid 300mg, UDCA Tablet, Liver Care Medicine, Hepatic Support, URSOGEST 300",
-    //   image: "/products/gastro/ursogest-300.jpg",
-    //   category: "gastroenterology",
-    // },
+    {
+      name: "GASOBAL",
+      slug: "gasobal",
+      composition: "",
+      seoTitle: "GASOBAL | Balsven Health Care",
+      seoDescription: "",
+      keywords: "GASOBAL, Balsven Health Care",
+      image: gasobalImg,
+      category: "gastroenterology",
+    },
 
-    // {
-    //   name: "GASOBAL",
-    //   slug: "gasobal",
-    //   composition: "Simethicone 80mg, Activated Charcoal 250mg",
-    //   seoTitle: "GASOBAL Anti-Gas & Digestive Relief Tablet | Balsven",
-    //   seoDescription:
-    //     "GASOBAL combines Simethicone and Activated Charcoal to help relieve bloating, gas discomfort and digestive disturbances.",
-    //   keywords:
-    //     "Gas Relief Tablet, Simethicone Tablet, Activated Charcoal Supplement, Digestive Health, GASOBAL",
-    //   image: "/products/gastro/gasobal.jpg",
-    //   category: "gastroenterology",
-    // },
+    {
+      name: "CINTOVEN",
+      slug: "cintoven",
+      composition: "",
+      seoTitle: "CINTOVEN | Balsven Health Care",
+      seoDescription: "",
+      keywords: "CINTOVEN, Balsven Health Care",
+      image: cintovenImg,
+      category: "gastroenterology",
+    },
+
+    {
+      name: "URSOGEST-300",
+      slug: "ursogest-300",
+      composition: "",
+      seoTitle: "URSOGEST-300 | Balsven Health Care",
+      seoDescription: "",
+      keywords: "URSOGEST-300, Balsven Health Care",
+      image: ursogestImg,
+      category: "gastroenterology",
+    },
 
     {
       name: "VENRAFT",
